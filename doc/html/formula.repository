@@ -1,0 +1,109 @@
+\form#0:$ R $
+\form#1:$ z $
+\form#2:$ R = \sqrt{x^2 + y^2} $
+\form#3:\[ \rho_g(R,z) = \rho_R(R) \exp{ \left[ - \frac{ \Phi_z }{ c_s^2 } \right] } \, . \]
+\form#4:\[ \Phi_z(R,z) = \Phi(R,z) - \Phi(R,0) \]
+\form#5:$ \Phi(R,z) $
+\form#6:\[ \Phi = \Phi_g + \Phi_{ext} \]
+\form#7:$ z = 0 $
+\form#8:\[ \rho_R(R) \equiv \rho_g(R,z=0) = \frac{ 1 }{ S } ~\Sigma_g(R) \, . \]
+\form#9:$ \Sigma_g(R) $
+\form#10:\[ \Sigma_g(R) = \Sigma_0 \exp{ \left[ - \frac{ R }{ R_d } \right] } \, . \]
+\form#11:$ S $
+\form#12:\begin{eqnarray*} S & = & \int_{-\infty}^{\infty} \exp[ -\Phi_z / c_s^2 ] ~dz \\ & = & 2 \int_{0}^{\infty} \exp[ -\Phi_z / c_s^2 ] ~dz \, , \end{eqnarray*}
+\form#13:\[ c_s^2 = (\gamma - 1) ~e(T) = \frac{ k_B T }{ \mu m_p } \]
+\form#14:$ \mu $
+\form#15:$ R_d $
+\form#16:$ \Sigma_0 $
+\form#17:$ R = 0 $
+\form#18:\[ p_g = c_s^2 ~\rho_g \, . \]
+\form#19:$ \Phi_z(R,z) $
+\form#20:\[ \Phi(R,z) = \Phi_z(R,z) + \Phi(R,0) \, .\]
+\form#21:$ c_s $
+\form#22:\[ \frac { d^2 }{ dz^2 } \Phi_{g,z} = 4 \pi G ~\rho_R(R) ~\exp{ \left[ - \frac{ \Phi_z }{ c_s^2 } \right] } \]
+\form#23:\[ \Phi_{g,z}(R,z) = \Phi_g(R,z) - \Phi_g(R,0) \, , \]
+\form#24:\begin{eqnarray*} z_0 = \frac{ c_s^2 }{ 2 \pi G \Sigma_0 } & \qquad & \textnormal{ : vertical scale } \\ \tilde{R} = \frac{ R }{ R_d } & \qquad & \textnormal{ : scaled radial coordinate } \\ x = \frac{ z }{ z_0 } & \qquad & \textnormal{ : scaled vertical coordinate } \\ W = -\frac{ \Phi_{g,z} }{ c_s^2 } & \qquad & \textnormal{ : scaled gas potential difference } \\ f_{\rho} = \frac{ 1 }{ \tilde{S} } \exp[ -\tilde{R} ] & \qquad & \textnormal{ : scaled gas density at z=0 } \\ \tilde{S} = \frac{ S }{ 2 z_0 } & \qquad & \textnormal{ : scaled surface-density normalisation } \end{eqnarray*}
+\form#25:$ z_0 $
+\form#26:$ \Phi_z = \Phi_{g,z} $
+\form#27:\[ \frac{ d^2 }{ dx^2 } W = -f_{\rho}(\tilde{R}) ~\exp[ W ] \, . \]
+\form#28:$ \Phi_{ext} $
+\form#29:\[ \frac{ d^2 }{ dx^2 } W = -f_{\rho}(\tilde{R}) ~\exp[ W ] ~\exp{ \left[ - \frac{ \Phi_{ext,z} }{ c_s^2 } \right] } \, , \]
+\form#30:\[ \Phi_{ext,z}(R,z) = \Phi_{ext}(R,z) - \Phi_{ext}(R,0) \, . \]
+\form#31:\begin{eqnarray*} W_1 & = & W \\ W_2 & = & \frac{ dW_1 }{ dx } \\ W_3 & = & \exp{ [ W_1 ] } \end{eqnarray*}
+\form#32:\begin{eqnarray*} \frac{ d }{ dx } W_1 & = & W_2 \phantom{-f_{\rho}(\tilde{R})~W_3} \qquad \textnormal{ (by definition) } \\ \frac{ d }{ dx } W_2 & = & -f_{\rho}(\tilde{R}) ~W_3 \phantom{W_2} \qquad \textnormal{ (this is Poisson equation) } \\ \frac{ d }{ dx } W_3 & = & W_3 ~W_2 \phantom{~-f_{\rho}(\tilde{R}} \qquad \textnormal{ (by definition of W2 and W3) } \end{eqnarray*}
+\form#33:\begin{eqnarray*} W_1(x=0) & = & 0 \qquad \textnormal{ : potential vanishes in the equatorial plane } \\ \frac{ d }{ dx } W_1(x=0) & = & 0 \qquad \textnormal{ : force vanishes in the equatorial plane } \\ W_3(x=0) & = & 1 \qquad \textnormal{ : density in the equatorial plane (assuming the scaled S = 1) } \end{eqnarray*}
+\form#34:$ W $
+\form#35:$ \tilde{R} $
+\form#36:$ x $
+\form#37:$ W_1 $
+\form#38:$ \exp{ [ W_1 ] } $
+\form#39:$ f_{\rho} $
+\form#40:$ (\tilde{R},x) $
+\form#41:\begin{eqnarray*} W_1 & = & W \\ W_2 & = & \frac{ W_1 }{ dx } \\ W_3 & = & \exp{ [ W_1 ] } \end{eqnarray*}
+\form#42:\begin{eqnarray*} \frac{ d }{ dx } W_1 & = & W_2 \\ \frac{ d }{ dx } W_2 & = & -f_{\rho}(\tilde{R}) ~W_3 ~\exp[ -\Phi_{ext,z} / c_s^2 ] \\ \frac{ d }{ dx } W_3 & = & W_3 ~W_2 \end{eqnarray*}
+\form#43:\begin{eqnarray*} W_1(x=0) & = & 0 \qquad \textnormal{ potential vanishes in the equatorial plane } \\ \frac{ d }{ dx } W_1(x=0) & = & 0 \qquad \textnormal{ force vanishes in the equatorial plane } \\ W_3(x=0) & = & 1 \qquad \textnormal{ density in the equatorial plane (assuming the scaled S = 1) } \end{eqnarray*}
+\form#44:$ f_{\rho} = \exp[ -\tilde{R} ] $
+\form#45:$ \Phi_{ext} = 0 $
+\form#46:$ (R,z) $
+\form#47:$ c_s^2 $
+\form#48:\begin{eqnarray*} z_0 & = & \frac{ 1 }{ 2 \pi G } ~c_s^2 ~\frac{ 1 }{ \Sigma_0 } \\ & \sim & 2 \times 10^{20} {\rm ~cm} ~\left( \frac{ c_s }{ 10 {\rm ~kms^{-1}} } \right)^2 ~\left( \frac{ 10^{-2} {\rm ~g}/{\rm ~cm}^2 }{ \Sigma_0 } \right) \, . \end{eqnarray*}
+\form#49:$ \mu = 1 $
+\form#50:$ 10^4 $
+\form#51:$ 10 {\rm ~kms^{-1}} $
+\form#52:$ 5 \times 10^7 {\rm ~M_{\odot}} / {\rm ~kpc}^2 \sim 10^{-2} {\rm ~g}/{\rm ~cm}^2 $
+\form#53:$ (R,z)=(0,0) $
+\form#54:$ z_0 \sim 2 \times 10^{20} {\rm ~cm} = 0.06 {\rm ~kpc} $
+\form#55:$ x_{max} = 10^6 $
+\form#56:$ \sim 60 {\rm ~Mpc} $
+\form#57:$ \tilde{\rho} = f_{\rho}(\tilde{R}) ~\exp[W_1] $
+\form#58:$ (\tilde{R}, x) $
+\form#59:$ (\Sigma_0 / 2 z_0) $
+\form#60:\[ \rho(R,z) = \frac{ \Sigma_0 }{ 2 z_0 } ~\tilde{\rho} \, , \]
+\form#61:\[ V^2_p = \left. \frac{ R }{ \rho_g } \frac{ \partial \rho_g }{ \partial R } \right\vert_{z=0} \]
+\form#62:\[ V^2_g = \left. R \frac{ \partial\Phi_g }{ \partial R } \right\vert_{z=0} \, , \]
+\form#63:$R$
+\form#64:$ (4 \pi G \Sigma_0 R_d) = (2 c_s^2 R_d / z_0) $
+\form#65:$ V^2_p < 0 $
+\form#66:\[ V^2_{\Phi} = \left. R \frac{ \partial \Phi_{ext} }{ \partial R } \right\vert_{z=0} \, , \]
+\form#67:${\rm cm^2 / s^2} $
+\form#68:$ \tilde{\rho}(R,0) $
+\form#69:$ W_1(R,0) $
+\form#70:$ W_1(0,0) \equiv 0 $
+\form#71:$ W_1(R,0) < 0 $
+\form#72:$ R > 0$
+\form#73:$ \Sigma_g / \Sigma_0 $
+\form#74:\[ Q(R) \equiv \frac{ c_s \, \kappa(R) }{ \pi G \, \Sigma_g(R) } \, , \]
+\form#75:$ \kappa $
+\form#76:\[ \kappa^2(R) \equiv \left.\frac{ 3 }{ R } \frac{ \partial \Phi }{ \partial R } \right\vert_{z=0} + \left.\frac{ \partial^2 \Phi }{ \partial R^2 }\right\vert_{z=0} \, . \]
+\form#77:\[ \Phi_g(R,z) = \Phi_{g,z}(R,z) + \Phi_g(R,0) \, .\]
+\form#78:$ \Phi_g(R,z) < 0 $
+\form#79:$ R,z > 0 $
+\form#80:$ \Phi_g(0,0) \equiv 0 $
+\form#81:\[ V^2_{tot} = V^2_{g} + V^2_{p} \, \left[ + V^2_{\Phi} \right] \, .\]
+\form#82:$ V^2_g $
+\form#83:$ {\rm sech}^2 $
+\form#84:$ Q(R) > 1 \, ~\forall R $
+\form#85:\begin{eqnarray*} \frac{ d }{ dx } W_1 & = & W_2 \phantom{-f_{\rho}(\tilde{R})~W_3} \qquad \textnormal{ (by definition) } \\ \frac{ d }{ dx } W_2 & = & -f_{\rho}(\tilde{R}) ~W_3 \phantom{W_2} \qquad \textnormal{ (this is the reduced Poisson equation) } \\ \frac{ d }{ dx } W_3 & = & W_3 ~W_2 \phantom{~-f_{\rho}(\tilde{R}} \qquad \textnormal{ (by definition of W2 and W3) } \end{eqnarray*}
+\form#86:\[ \rho_g(R,z) = \rho_R(R) \exp{ \left[ - \frac{ \psi_z }{ c_s^2 } \right] } \, . \]
+\form#87:\[ \psi_z(R,z) = \psi(R,z) - \psi(R,0) \]
+\form#88:$ \psi(R,z) $
+\form#89:\[ \psi = \psi_g + \psi_{ext} \]
+\form#90:\begin{eqnarray*} S & = & \int_{-\infty}^{\infty} \exp[ -\psi_z / c_s^2 ] ~dz \\ & = & 2 \int_{0}^{\infty} \exp[ -\psi_z / c_s^2 ] ~dz \, , \end{eqnarray*}
+\form#91:$ \psi_z(R,z) $
+\form#92:\[ \psi(R,z) = \psi_z(R,z) + \psi(R,0) \, .\]
+\form#93:\[ \frac { d^2 }{ dz^2 } \psi_{g,z} = 4 \pi G ~\rho_R(R) ~\exp{ \left[ - \frac{ \psi_z }{ c_s^2 } \right] } \]
+\form#94:\[ \psi_{g,z}(R,z) = \psi_g(R,z) - \psi_g(R,0) \, , \]
+\form#95:\begin{eqnarray*} z_0 = \frac{ c_s^2 }{ 2 \pi G \Sigma_0 } & \qquad & \textnormal{ : vertical scale } \\ \tilde{R} = \frac{ R }{ R_d } & \qquad & \textnormal{ : scaled radial coordinate } \\ x = \frac{ z }{ z_0 } & \qquad & \textnormal{ : scaled vertical coordinate } \\ W = -\frac{ \psi_{g,z} }{ c_s^2 } & \qquad & \textnormal{ : scaled gas potential difference } \\ f_{\rho} = \frac{ 1 }{ \tilde{S} } \exp[ -\tilde{R} ] & \qquad & \textnormal{ : scaled gas density at z=0 } \\ \tilde{S} = \frac{ S }{ 2 z_0 } & \qquad & \textnormal{ : scaled surface-density normalisation } \end{eqnarray*}
+\form#96:$ \psi_z = \psi_{g,z} $
+\form#97:$ \psi_{ext} $
+\form#98:\[ \frac{ d^2 }{ dx^2 } W = -f_{\rho}(\tilde{R}) ~\exp[ W ] ~\exp{ \left[ - \frac{ \psi_{ext,z} }{ c_s^2 } \right] } \, , \]
+\form#99:\[ \psi_{ext,z}(R,z) = \psi_{ext}(R,z) - \psi_{ext}(R,0) \, . \]
+\form#100:\begin{eqnarray*} \frac{ d }{ dx } W_1 & = & W_2 \\ \frac{ d }{ dx } W_2 & = & -f_{\rho}(\tilde{R}) ~W_3 ~\exp[ -\psi_{ext,z} / c_s^2 ] \\ \frac{ d }{ dx } W_3 & = & W_3 ~W_2 \end{eqnarray*}
+\form#101:$ \psi_{ext} = 0 $
+\form#102:\[ V^2_g = \left. R \frac{ \partial\psi_g }{ \partial R } \right\vert_{z=0} \, , \]
+\form#103:\[ V^2_{\psi} = \left. R \frac{ \partial \psi_{ext} }{ \partial R } \right\vert_{z=0} \, , \]
+\form#104:\[ \kappa^2(R) \equiv \left.\frac{ 3 }{ R } \frac{ \partial \psi }{ \partial R } \right\vert_{z=0} + \left.\frac{ \partial^2 \psi }{ \partial R^2 }\right\vert_{z=0} \, . \]
+\form#105:\[ \psi_g(R,z) = \psi_{g,z}(R,z) + \psi_g(R,0) \, .\]
+\form#106:$ \psi_g(R,z) < 0 $
+\form#107:$ \psi_g(0,0) \equiv 0 $
+\form#108:\[ V^2_{tot} = V^2_{g} + V^2_{p} \, \left[ + V^2_{\psi} \right] \, .\]

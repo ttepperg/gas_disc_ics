@@ -1,0 +1,47 @@
+(C) Thor Tepper-Garcia (2017)
+
+# Documentation
+
+For detailed information about this code, please refer to the website give
+above, or open in a browser the file (see left colum):
+
+Source -> doc -> html -> index.html
+
+.
+
+
+# Installation
+
+If you have a working GNU C compiler on your system, installing this programm
+should be as easy as running the compiling script provided with this
+distribution in the shell:
+
+?> ./compile_script.bash
+
+NOTE: Edit the above script to change the currently used 'gcc' compiler to one
+appropriate to your system.
+
+
+# Run
+
+The previous step will create an executable, 'disc_poisson_solver', which may
+be run simply by invoking in the shell:
+
+?> ./disc_poisson_solver
+
+
+# Input
+
+The values of the input parameters are set in a custom file in:
+
+./input_params
+
+. See in there for examples.
+
+DO NOT FORGET TO RE-COMPILE AFTER EDITING FOR THE CHANGES TO HAVE AN EFFECT!
+
+
+# Output
+
+Please consult the documentation for details on the output.
+
