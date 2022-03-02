@@ -1,0 +1,5 @@
+Doxyfile_DiscPot
+customdoxygen.css
+disc_poisson_solver
+disc_poisson_solver.dox
+output/
