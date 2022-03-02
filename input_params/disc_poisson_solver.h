@@ -1,4 +1,4 @@
-// ATTENTION: The following parameters are better left unchanged! But if you feel you need to, do so ay your own risk.
+// ATTENTION: The following parameters are better left unchanged! But if you feel you need to, do so at your own risk.
 
 // The following define the integration range of Poisson's equation over x, the precision of the numerical solution, and the resolution of the solution on the grid for the scaled vertical coordinate. All these affect the integration via odeint. Note that a more frequent saving leads to better solution, since the error introduced when interpolating in order to compute the surface density normalisation is smaller. That being said, values of 1.0e-4 or smaller should be fine.
 #define X_INT_ORIGIN 0.0 //FLT_MIN
