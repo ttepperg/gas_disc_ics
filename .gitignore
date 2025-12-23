@@ -1,3 +1,5 @@
+.DS_Store
+*/.DS_Store
 Doxyfile_DiscPot
 customdoxygen.css
 disc_poisson_solver
